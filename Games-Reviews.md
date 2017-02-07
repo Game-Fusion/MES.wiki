@@ -13,7 +13,7 @@ Review: Skyfall is a unique game that does not seem to draw any inspiration from
 Description: A simple TRON style multiplayer game. A 2 player Rednet multiplayer game where the objective is to outlast your opponent.
 
 Review: TRON is, simply put, fantastic. I cannot fault TRON - rednet spam aside. The gameplay is simple but effective, and is a blast to play with another player. The best ComputerCraft multiplayer game there is.
-## **#Score: 10/10**
+## **Score: 10/10**
 
 ## Whosit! (TNT_Nolan)
 
